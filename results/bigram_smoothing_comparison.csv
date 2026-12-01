@@ -1,0 +1,5 @@
+Model,Dataset,Transitions,Zero_Probability,NLL_Loss,Perplexity,Accuracy_Percent
+Unsmoothed Bigram,Training,169145,0,2.4533541202545166,11.627280235290527,22.873274981975555
+Unsmoothed Bigram,Validation,21047,6,inf,inf,23.095928132534027
+Laplace Smoothed Bigram,Training,169145,0,2.454174757003784,11.636826515197754,22.873274981975555
+Laplace Smoothed Bigram,Validation,21047,0,2.453948974609375,11.634199142456055,23.095928132534027

@@ -1,0 +1,2 @@
+Model,Total_Generated,Non_Empty,Empty,Unique_Names,Average_Length,Minimum_Length,Maximum_Length,Training_Matches,Known_Dataset_Matches,Novel_Names,Novelty_Rate,Uniqueness_Rate
+MLP,1000,1000,0,981,6.293,2,26,153,188,812,81.2,98.1

@@ -1,0 +1,3 @@
+Model,Total_Generated,Non_Empty,Empty,Unique_Names,Average_Length,Minimum_Length,Maximum_Length,Training_Matches,Known_Dataset_Matches,Novel_Names,Novelty_Rate,Uniqueness_Rate
+Statistical Bigram,1000,1000,0,833,6.532,1,50,77,96,904,90.4,83.3
+Neural Bigram,1000,1000,0,833,6.551,1,50,78,96,904,90.4,83.3

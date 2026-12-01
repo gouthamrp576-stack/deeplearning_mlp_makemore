@@ -1,0 +1,19 @@
+{
+    "dataset_name": "Makemore Names Dataset",
+    "dataset_source": "https://github.com/karpathy/makemore",
+    "random_seed": 42,
+    "original_names": 32033,
+    "duplicate_entries_removed": 2539,
+    "cleaned_names": 29494,
+    "training_names": 23595,
+    "validation_names": 2949,
+    "testing_names": 2950,
+    "train_ratio": 0.8,
+    "validation_ratio": 0.1,
+    "test_ratio": 0.1,
+    "vocabulary_size": 27,
+    "remaining_duplicates": 0,
+    "train_validation_overlap": 0,
+    "train_test_overlap": 0,
+    "validation_test_overlap": 0
+}

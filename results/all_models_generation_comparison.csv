@@ -1,0 +1,6 @@
+Model,Total_Generated,Non_Empty,Empty,Unique_Names,Average_Length,Minimum_Length,Maximum_Length,Training_Matches,Known_Dataset_Matches,Novel_Names,Novelty_Rate,Uniqueness_Rate
+Statistical Bigram,1000,1000,0,833,6.532,1,50,77,96,904,90.4,83.3
+Neural Bigram,1000,1000,0,833,6.551,1,50,78,96,904,90.4,83.3
+MLP,1000,1000,0,981,6.293,2,26,153,188,812,81.2,98.1
+MLP-Improved-Initialization,1000,1000,0,960,6.077,2,23,198,247,753,75.3,96.0
+MLP-BatchNorm,1000,999,1,970,6.2042042042042045,1,22,188,225,774,77.47747747747748,97.09709709709709
