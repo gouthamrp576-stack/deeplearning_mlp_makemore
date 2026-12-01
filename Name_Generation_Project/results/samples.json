@@ -1,0 +1,62 @@
+{
+  "count_bigram": [
+    "b",
+    "myayarah",
+    "jenar",
+    "sh",
+    "arn",
+    "d",
+    "ton",
+    "eylurgestrayriporaelo",
+    "mionytonsha",
+    "mbrel"
+  ],
+  "neural_bigram": [
+    "b",
+    "myamarah",
+    "jenar",
+    "sh",
+    "krn",
+    "d",
+    "ton",
+    "eyluriestrayriprea",
+    "st",
+    "mion"
+  ],
+  "mlp_3": [
+    "bnovanyrah",
+    "jener",
+    "shayan",
+    "daton",
+    "emlurgest",
+    "caria",
+    "jael",
+    "hinolynnashi",
+    "marel",
+    "xinie"
+  ],
+  "mlp_3_bn": [
+    "bnovanyrah",
+    "jerel",
+    "shayan",
+    "dhi",
+    "moerlurgest",
+    "caria",
+    "jael",
+    "",
+    "mika",
+    "toana"
+  ],
+  "mlp_5_bn": [
+    "bnovamarah",
+    "jenel",
+    "shaymu",
+    "diton",
+    "emlurgest",
+    "cariplea",
+    "st",
+    "miony",
+    "cashi",
+    "marel"
+  ]
+}

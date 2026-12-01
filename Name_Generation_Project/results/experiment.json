@@ -1,0 +1,28 @@
+{
+  "split": {
+    "train": {
+      "names": 23595,
+      "targets": 169086
+    },
+    "val": {
+      "names": 2949,
+      "targets": 21092
+    },
+    "test": {
+      "names": 2950,
+      "targets": 21150
+    }
+  },
+  "alphabet": ".abcdefghijklmnopqrstuvwxyz",
+  "data_sha256": "0a30b5557f192f32ab962680889aac5f6fda0f4cecf40a6d0b5694f58ea8cc4d",
+  "seed": 41,
+  "sample_seed": 12,
+  "steps": 5000,
+  "batch_size": 128,
+  "winner": "mlp_5_bn",
+  "test_nll": 2.155244752419474,
+  "test_perplexity": 8.63000213440757,
+  "python": "3.11.9",
+  "torch": "2.0.1+cpu",
+  "mlflow": "2.11.0"
+}
