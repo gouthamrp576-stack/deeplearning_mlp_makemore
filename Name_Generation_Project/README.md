@@ -83,13 +83,7 @@ The file contains 32,033 rows and 29,494 distinct spellings. Deduplication preve
 
 The validation winner achieved test NLL **2.1552** and perplexity **8.63**. At context three, BatchNorm reduced saturation on the diagnostic batch and produced a very similar, slightly higher validation loss. The five-character variant also has a larger input weight matrix. The fixed seed and parameter difference limit what this single experiment establishes.
 
-## Class check-in and demo
 
-**Five-minute check-in, December 1.** Show the “ali” transformation (1 minute), compare the fitted and learned bigram (1 minute), explain the MLP forward pass and the two gradient checks (2 minutes), then show a saved sample and validation score (1 minute).
-
-**Ten-minute presentation, December 8.** Spend 1 minute on the question and data, 2 on bigrams and the MLP, 2 on backpropagation and the saturation experiment, 2 comparing MLflow runs and the held-out result, 2 generating names live, and 1 on limits and actual contributions. Rehearse the sampling commands after installing the environment.
-
-Before submitting, enter each confirmed member's actual work and evidence on page 3 of the PDF. Blank fields are editable in a PDF reader. Save a filled copy and update the Markdown report to match. The supplied brief calls for three students. Ulviyya Rahimova and Goutham Raju Purushotham are the two names confirmed so far. The coding brief covers videos 1–3; the individual quiz in the brief covers five videos.
 
 ## Credits
 
